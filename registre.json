@@ -1,0 +1,10 @@
+[
+ {
+  "version": "1.0.0",
+  "fichier": "modele-1.0.0.joblib",
+  "empreinte": "ad29f9e7b39e3f0cb083acb86e2715bc9ac5e1ad35bdde9f9b28398bada58ea5",
+  "entraine_le": "2026-12-25 13:55",
+  "stade": "production",
+  "resultat_test": "AUC=0.7921, pr\u00e9cision=0.1402, rappel=0.2381, F1=0.1765"
+ }
+]
